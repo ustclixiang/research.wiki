@@ -1,1 +1,2 @@
-there was increased expression of nutrient receptors GLUT1, transferrin receptor (CD71) and large neutral amino acid transporter (CD98) in CD24+ iNKT cells as compared to CD24- iNKT cells.
+Autophagy is an important cellular process required for cell homeostasis and can serve as an alternate source for energy production during nutrient deprivation. Thus, cells defective in autophagy could become hypersensitive to nutrient deprivation.
+There was increased expression of nutrient receptors GLUT1, transferrin receptor (CD71) and large neutral amino acid transporter (CD98) in CD24+ iNKT cells as compared to CD24- iNKT cells.
