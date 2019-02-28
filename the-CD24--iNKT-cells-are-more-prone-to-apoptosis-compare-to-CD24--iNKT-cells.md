@@ -1,2 +1,71 @@
 Autophagy is an important cellular process required for cell homeostasis and can serve as an alternate source for energy production during nutrient deprivation. Thus, cells defective in autophagy could become hypersensitive to nutrient deprivation.
 There was increased expression of nutrient receptors GLUT1, transferrin receptor (CD71) and large neutral amino acid transporter (CD98) in CD24+ iNKT cells as compared to CD24- iNKT cells.
+
+
+# Introduction
+Invariant natural killer T cells (iNKT cells) are a subset of innate-like T cell participating in both adaptive and innate immunity by producing a broad range of cytokines upon activation.[1,2]
+A major characteristic that separate them from conventional T cells which have a variant T cell antigen receptor (TCR) is their expression of an invariant Vα14-Jα18 TCR α-chain in combination with defined TCR β- chains, recognizing self and foreign lipid antigens presented by CD1d.[2,5]
+
+Analogous to T helper cells, iNKT cells differentiated into different subsets according to their transcript profile and tissue environment.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Using an invariant T cell receptor (TCR), they recognize self and foreign lipid antigens presented by CD1d in a conserved manner.
+
+subset of unconventional T cells that participate in both adaptive and innate immunity
+
+
+Natural killer T (NKT) cells constitute a conserved T cell sublineage with unique properties, including reactivity for a synthetic glycolipid presented by CD1d, expression of an invariant T cell antigen receptor (TCR) α chain, and unusual requirements for thymic selection. They rapidly produce many cytokines after stimulation and thus influence diverse immune responses and pathogenic processes.
+
+
+
+Invariant natural killer T cells (iNKT cells) are an innate-like T cell subset that expresses an invariant T cell receptor (TCR) α-chain and recognizes lipids presented on CD1d. They secrete diverse cytokines and can influence many types of immune responses. Despite having highly similar TCR specificities, iNKT cells differentiate in the thymus into distinct subsets that are analogous to T helper 1 (TH1), TH2 and TH17 cell subsets.
+
+Upon activation, iNKT cells rapidly secrete a broad range of cytokines thus allowing them to participate in multiple immune diseases such as infection, cancer, and autoimmunity
+
+
+
+1.	Invariant natural killer T cells: an innate activation scheme linked to diverse effector functions
+Patrick J. Brennan, Manfred Brigl & Michael B. Brenner
+Nature Reviews Immunology volume 13, pages 101–117 (2013)   https://www.nature.com/articles/nri3369
+
+3. Tissue-specific functions of invariant natural killer T cells
+Catherine M. Crosby & Mitchell Kronenberg 
+Nature Reviews Immunology volume 18, pages559–574 (2018)
+https://www.nature.com/articles/s41577-018-0034-2
+
+2. The Biology of NKT Cells
+Albert Bendelac,1 Paul B. Savage,2 and Luc Teyton3
+Annual Review of Immunology Vol. 25:297-336
+https://doi.org/10.1146/annurev.immunol.25.022106.141711
+https://www.annualreviews.org/doi/10.1146/annurev.immunol.25.022106.141711
+
+4. Dual Modifications of α-Galactosylceramide Synergize to Promote Activation of Human Invariant Natural Killer T Cells and Stimulate Anti-tumor Immunity. 
+Chennamadhavuni D, Saavedra-Avila N A, Carreño L J, et al. Cell chemical biology, 2018, 25(5):571-584.e8.
+https://www.cell.com/cell-chemical-biology/fulltext/S2451-9456(18)30222-8
+5. Recognition of CD1d-restricted antigens by natural killer T cells
+Jamie Rossjohn, Daniel G. Pellicci, Onisha Patel, Laurent Gapin & Dale I. Godfrey
+Nature Reviews Immunology volume 12, pages 845–857 (2012)
+https://www.nature.com/articles/nri3328
+
+
+
+
+
+
+
+
+
+ 
+
