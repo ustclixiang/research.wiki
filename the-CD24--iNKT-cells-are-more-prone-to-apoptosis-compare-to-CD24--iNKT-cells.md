@@ -34,7 +34,7 @@ Upon activation, iNKT cells rapidly secrete a broad range of cytokines thus allo
 
 In some disease models, type II NKT cells seem to have a more important role than do type I NKT cells12. Type II NKT cells are generally difficult to identify, although some progress has been made through the use of antigens to which they selectively respond, such as sulfatide, or the use of sulfatide-loaded CD1d tetramers13,19,20. At present, the best way to study the function of these cells in vivo is by comparing CD1d-deficient mice (which lack both type I and type II NKT cells) with Jα18-deficient mice (which lack only type I NKT cells)
 
-
+## Reference
 ### 1.Invariant natural killer T cells: an innate activation scheme linked to diverse effector functions
 Patrick J. Brennan, Manfred Brigl & Michael B. Brenner
 Nature Reviews Immunology volume 13, pages 101–117 (2013)   https://www.nature.com/articles/nri3369
