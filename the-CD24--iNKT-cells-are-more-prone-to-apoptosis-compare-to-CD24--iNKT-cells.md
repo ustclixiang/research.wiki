@@ -3,10 +3,13 @@ There was increased expression of nutrient receptors GLUT1, transferrin receptor
 
 
 # Introduction
-Invariant natural killer T cells (iNKT cells) are a subset of innate-like T cell participating in both adaptive and innate immunity by producing a broad range of cytokines upon activation.[1,2]
-A major characteristic that separate them from conventional T cells which have a variant T cell antigen receptor (TCR) is their expression of an invariant Vα14-Jα18 TCR α-chain in combination with defined TCR β- chains, recognizing self and foreign lipid antigens presented by CD1d.[2,5]
+Invariant natural killer T cells (iNKT cells) are a subset of innate-like T cell participating in both adaptive and innate immunity by producing a broad range of cytokines upon activation[1,2].
 
-Analogous to T helper cells, iNKT cells differentiated into NKT1, NKT2 and NKT17 cells according to their transcript profile in the thymus and migrate to different periphery tissue playing their specific functions[3,6,7].
+A major characteristic that separate them from conventional T cells which have a variant T cell antigen receptor (TCR) is their expression of an invariant Vα14-Jα18 TCR α-chain in combination with defined TCR β- chains, recognizing self and foreign lipid antigens presented by CD1d[2,5].
+
+Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 cells in the thymus according to their transcript profile and migrate to different periphery tissue playing their specific functions[3,6,7,9].
+
+In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
 
 
 
@@ -74,5 +77,7 @@ Dale I Godfrey, Sanda Stankovic & Alan G Baxter
 Nature Immunology volume 11, pages 197–206 (2010)
 https://www.nature.com/articles/ni.1841
 
-
-
+### 9.Tissue-Specific Distribution of iNKT Cells Impacts Their Cytokine Response
+You JeongLee Haiguang Wang Gabriel J.Starrett Vanessa Phuong Stephen C.Jameson Kristin A.Hogquist
+https://doi.org/10.1016/j.immuni.2015.06.025
+https://www.sciencedirect.com/science/article/pii/S1074761315003532?via%3Dihub#fig3
