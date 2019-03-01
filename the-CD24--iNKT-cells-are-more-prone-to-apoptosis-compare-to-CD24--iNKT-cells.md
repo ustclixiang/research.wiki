@@ -11,6 +11,8 @@ Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 
 
 In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
 
+Here we found that a population of iNKTs  Ter119+ CD24+ specific in the liver 
+
 
 
 
@@ -81,3 +83,4 @@ https://www.nature.com/articles/ni.1841
 You JeongLee Haiguang Wang Gabriel J.Starrett Vanessa Phuong Stephen C.Jameson Kristin A.Hogquist
 https://doi.org/10.1016/j.immuni.2015.06.025
 https://www.sciencedirect.com/science/article/pii/S1074761315003532?via%3Dihub#fig3
+***
