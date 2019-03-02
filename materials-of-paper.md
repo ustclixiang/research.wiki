@@ -2,7 +2,7 @@ CD24hi Tetramerhi CD69hi NKT cell lineage precursors that are present in the nor
 
 Characterization of the early stages of thymic NKT cell development
 Kamel Benlagha, Datsen G. Wei, Joel Veiga, Luc Teyton, Albert Bendelac
-DOI: 10.1084/jem.20050456
+https://doi.org/10.1084/jem.20050456
 
 
 Immunotherapeutic potential for ceramide-based activators of iNKT cells
