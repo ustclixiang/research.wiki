@@ -9,6 +9,7 @@ A major characteristic that separate them from conventional T cells which have a
 
 Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 cells in the thymus according to their transcript profile and migrate to different periphery tissue playing their specific functions[3,6,7,9].
 
+
 In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
 
 Here we found that a population of iNKTs  Ter119+ CD24+ specific in the liver 
