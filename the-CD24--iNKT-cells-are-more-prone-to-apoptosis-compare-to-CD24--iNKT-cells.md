@@ -50,11 +50,14 @@ In some disease models, type II NKT cells seem to have a more important role tha
 ### Reagents
 α-Galactosylceramide (α-GalCer; KRN7000) was purchased from Avanti Polar Lipids. Percoll was obtained from GE Healthcare. 
 ### Antibodies and tetramers
-Cells were analyzed on FACS VERSE (BD Biosciences) and FlowJo software (Tristar). Cells were stained with following reagents: CD24-FITC/PE/BV421/Percp cy5.5/PE cy7 (M1-69),, anti-TCRβ (H57–597),, anti-CD69 (H1.2F3),, , which were purchase from BioLegend. Fluorescein isothiocyanate (FITC)-labeled BrdU Flow Kit, anti-RORγt (Q31–378), anti-TCR Vβ8.3 (1B3.3) and anti-GATA3 (L50–823) were obtained from BD Biosciences.
+Cells were analyzed on FACS VERSE (BD Biosciences) and FlowJo software (Tristar). Cells were stained with following reagents: CD24-FITC/PE/BV421/Percp cy5.5/PE cy7 (M1-69),, anti-TCRβ (H57–597),, anti-CD69 (H1.2F3),, , which were purchase from BioLegend.  were obtained from BD Biosciences.
 
-Anti-CD44 (IM7), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-CD24 (M1/69), anti-CD48 (HM48−1), anti-Ki-67 (16A8), anti-CD8α (53–6.7), anti-CD4 (GK1.5), anti-TCR Vβ7 (TR310), anti-TCR Vβ8.1, 8.2 (KJ16–133.18),  , anti-PD-1 (29F.1A12), anti-LAG-3 (C9B7W), rat IgG1 κ isotype control antibody (RTK2071), anti-CTLA-4 (UC10–4B9), Armenian hamster IgG isotype control antibody (HTK888), anti-CD160 (7H1), rat IgG2a κ isotype control (RTK2758), rat IgG2b κ isotype control (RTK4530), mouse IgG1 κ isotype control antibody (MOPC-21),  anti-CD16/32 (93), anti-CD11b (M1/70), anti-CD11c (N418), anti-TER-119/Erythroid (TER-119), anti-Ly-6G/Ly-6c (Gr-1) (RB6–8C5), and anti-TCR γ/δ (GL3) were purchase from BioLegend.
 
 For staining of iNKT cells, phycoerythrin (PE)- or allophycocyanin (APC)-conjugated PBS-57 loaded on mouse CD1d tetramers (mCD1d/PBS-57) were obtained from the Tetramer Core Facility of the National Institutes of Health.
+
+Anti-CD44 (IM7), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-CD24 (M1/69), , anti-Ki-67 (16A8), anti-CD8α (53-6.7), anti-CD4 (GK1.5), anti-TCR Vβ7 (TR310), anti-TCR Vβ8.1, 8.2 (KJ16–133.18),  , anti-PD-1 (29F.1A12), , rat IgG1 κ isotype control antibody (RTK2071), anti-CTLA-4 (UC10–4B9), Armenian hamster IgG isotype control antibody (HTK888), , rat IgG2a κ isotype control (RTK2758), rat IgG2b κ isotype control (RTK4530), mouse IgG1 κ isotype control antibody (MOPC-21),  anti-CD16/32 (93), anti-CD11b (M1/70), anti-CD11c (N418), anti-TER-119/Erythroid (TER-119), , and anti-TCR γ/δ (GL3) were purchase from BioLegend.
+
+
 
 ### Flow cytometry
 After blocking Fc receptors with anti-CD16/CD32 hybridoma supernatant, cells were stained with antibodies or tetramers on ice or at room temperature for 25 min. 
