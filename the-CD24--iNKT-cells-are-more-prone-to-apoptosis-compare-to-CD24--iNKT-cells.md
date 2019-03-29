@@ -11,6 +11,7 @@ Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 
 
 In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
 
+
 Here we found that a population of iNKTs  Ter119+ CD24+ specific in the liver 
 
 
@@ -40,7 +41,11 @@ Upon activation, iNKT cells rapidly secrete a broad range of cytokines thus allo
 In some disease models, type II NKT cells seem to have a more important role than do type I NKT cells12. Type II NKT cells are generally difficult to identify, although some progress has been made through the use of antigens to which they selectively respond, such as sulfatide, or the use of sulfatide-loaded CD1d tetramers13,19,20. At present, the best way to study the function of these cells in vivo is by comparing CD1d-deficient mice (which lack both type I and type II NKT cells) with Jα18-deficient mice (which lack only type I NKT cells)
 
 Autophagy is an important cellular process required for cell homeostasis and can serve as an alternate source for energy production during nutrient deprivation. Thus, cells defective in autophagy could become hypersensitive to nutrient deprivation.
+
 There was increased expression of nutrient receptors GLUT1, transferrin receptor (CD71) and large neutral amino acid transporter (CD98) in CD24+ iNKT cells as compared to CD24- iNKT cells.
+
+# Result
+
 
 
 
@@ -66,7 +71,7 @@ Anti-CD44 (IM7), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-CD24 (M1/69), 
 
 
 ### Flow cytometry
-After blocking Fc receptors with anti-CD16/CD32 hybridoma supernatant, cells were stained with antibodies or tetramers on ice or at room temperature for 25 min. 
+After blocking Fc receptors with anti-CD16/CD32 hybridoma supernatant, cells were stained with antibodies or tetramers on ice or at room temperature for 45 min.Subsequently, cells were washed and analyzed using a BD VERSE flow cytometer (BD Biosciences).
 
 
 
