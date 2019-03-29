@@ -1,5 +1,4 @@
-Autophagy is an important cellular process required for cell homeostasis and can serve as an alternate source for energy production during nutrient deprivation. Thus, cells defective in autophagy could become hypersensitive to nutrient deprivation.
-There was increased expression of nutrient receptors GLUT1, transferrin receptor (CD71) and large neutral amino acid transporter (CD98) in CD24+ iNKT cells as compared to CD24- iNKT cells.
+
 
 
 # Introduction
@@ -40,13 +39,20 @@ Upon activation, iNKT cells rapidly secrete a broad range of cytokines thus allo
 
 In some disease models, type II NKT cells seem to have a more important role than do type I NKT cells12. Type II NKT cells are generally difficult to identify, although some progress has been made through the use of antigens to which they selectively respond, such as sulfatide, or the use of sulfatide-loaded CD1d tetramers13,19,20. At present, the best way to study the function of these cells in vivo is by comparing CD1d-deficient mice (which lack both type I and type II NKT cells) with Jα18-deficient mice (which lack only type I NKT cells)
 
-
+Autophagy is an important cellular process required for cell homeostasis and can serve as an alternate source for energy production during nutrient deprivation. Thus, cells defective in autophagy could become hypersensitive to nutrient deprivation.
+There was increased expression of nutrient receptors GLUT1, transferrin receptor (CD71) and large neutral amino acid transporter (CD98) in CD24+ iNKT cells as compared to CD24- iNKT cells.
 
 
 
 
 
 ## Methods
+### Mice
+C57BL/6J mice were purchased from Beijing Vital River Laboratory Animal Technology Company.
+All mice were maintained in the C57BL/6 background, unless specified. They were kept in a specific pathogen-free environment. Sex- and age-matched animals between 5 and 16 weeks of age were used for experiments. Littermates were used whenever possible. All studies were performed in a non-blinded fashion. 
+
+All mice were housed and bred in a specific pathogen-free environment in the animal facility at University of Science and Technology of China.All of the animal procedures were approved by Local Ethics Committee for Animal Care and Use at University of Science and Technology of China.
+
 ### Reagents
 α-Galactosylceramide (α-GalCer; KRN7000) was purchased from Avanti Polar Lipids. Percoll was obtained from GE Healthcare. 
 ### Antibodies and tetramers
