@@ -69,11 +69,15 @@ For staining of iNKT cells, phycoerythrin (PE)- or allophycocyanin (APC)-conjuga
 Anti-CD44 (IM7), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-CD24 (M1/69), , anti-Ki-67 (16A8), anti-CD8α (53-6.7), anti-CD4 (GK1.5), anti-TCR Vβ7 (TR310), anti-TCR Vβ8.1, 8.2 (KJ16–133.18),  , anti-PD-1 (29F.1A12), , rat IgG1 κ isotype control antibody (RTK2071), anti-CTLA-4 (UC10–4B9), Armenian hamster IgG isotype control antibody (HTK888), , rat IgG2a κ isotype control (RTK2758), rat IgG2b κ isotype control (RTK4530), mouse IgG1 κ isotype control antibody (MOPC-21),  anti-CD16/32 (93), anti-CD11b (M1/70), anti-CD11c (N418), anti-TER-119/Erythroid (TER-119), , and anti-TCR γ/δ (GL3) were purchase from BioLegend.
 
 
-
+ 
 ### Flow cytometry
-After blocking Fc receptors with anti-CD16/CD32 hybridoma supernatant, cells were stained with antibodies or tetramers on ice or at room temperature for 45 min.Subsequently, cells were washed and analyzed using a BD VERSE flow cytometer (BD Biosciences).
+After blocking Fc receptors with anti-CD16/CD32 hybridoma supernatant, cells were stained with antibodies or tetramers on ice for 45 min.Subsequently, cells were washed and analyzed using a BD VERSE flow cytometer (BD Biosciences).
 
+### Intracellular staining for cytokines 
+To stain cytokines intracellularly, cells were fixed and permeabilized with BD Fixation/Permeabilization buffer followed by staining with fluorescence-labeled antibodies against IFN-γ or IL-4 in Permeabilization  buffer (eBioscience). 
 
+### Statistical analyses
+Prism software was used for unpaired or paired Student’s t-tests (two-tailed).Significance levels were defined as ns (not significant, P > 0.05), *P < 0.05, **P < 0.01, ***P < 0.001, and ****P < 0.0001.
 
 
 ## Reference
