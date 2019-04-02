@@ -8,11 +8,13 @@ A major characteristic that separate them from conventional T cells which have a
 
 Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 cells in the thymus according to their transcript profile and migrate to different periphery tissue playing their specific functions[3,6,7,9].
 
+The development of iNKTs can be classified into four stages according to their expression of CD24, CD44, NK1.1. :stage 0(CD24+ CD44- NK1.1-), stage 1 (CD24- CD44- NK1.1-),stage 2(CD24- CD44- NK1.1+),stage 3(CD24- CD44+ NK1.1+),
+
 
 In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
 
 
-Here we found that a population of iNKTs  Ter119+ CD24+ specific in the liver 
+Here we found that a population of iNKTs  which is Ter119+ CD24+ specifically in the liver instead of spleen
 
 
 
