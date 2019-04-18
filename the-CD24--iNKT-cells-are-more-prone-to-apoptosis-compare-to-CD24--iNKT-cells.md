@@ -2,14 +2,21 @@
 
 
 # Introduction
-Invariant natural killer T cells (iNKT cells) are a subset of innate-like T cell participating in both adaptive and innate immunity by producing a broad range of cytokines upon activation[1,2].
+Natural killer T cells (NKT cells) are innate-like T cells that recognize lipid antigens presented by non-classic class major histocompatibility complex molecules.
 
-A major characteristic that separate them from conventional T cells which have a variant T cell antigen receptor (TCR) is their expression of an invariant Vα14-Jα18 TCR α-chain in combination with defined TCR β- chains, recognizing self and foreign lipid antigens presented by CD1d[2,5].
+Invariant NKT cells are a major portion of NKT cells which have a variant T cell antigen receptor (TCR) containing an invariant TCRα chain and a limited TCRβ chains.
+
+Recognizing self and foreign lipid antigens presented by CD1d is an important characteristic that separating them from conventional T cells[2,5]
+
+Upon the activation of TCR and/or cytokine signals, iNKT cells rapidly releasing large amounts of cytokines such as interferon-γ (IFN-γ), interleukin-4 (IL-4) and IL-17 allowing then participating in both adaptive and innate immunity.
+
+
 
 Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 cells in the thymus according to their transcript profile and migrate to different periphery tissue playing their specific functions[3,6,7,9].
 
+The development of iNKTs 
 
-The development of iNKTs can be classified into four stages according to their expression of CD24, CD44, NK1.1. In the stage 0,NKT cells express the molecule CD24，whose characteristic are CD24+ CD44- NK1.1-,then the CD24 molecule is downregulated becoming stage 1 (CD24- CD44- NK1.1-).With the expression of CD44 and NK1.1 ,NKT cells develop into inmature (stage 2: CD24- CD44- NK1.1+)and mature stage(stage 3 CD24- CD44+ NK1.1+) . 
+can be classified into four stages according to their expression of CD24, CD44, NK1.1. In the stage 0,NKT cells express the molecule CD24，whose characteristic are CD24+ CD44- NK1.1-,then the CD24 molecule is downregulated becoming stage 1 (CD24- CD44- NK1.1-).With the expression of CD44 and NK1.1 ,NKT cells develop into inmature (stage 2: CD24- CD44- NK1.1+)and mature stage(stage 3 CD24- CD44+ NK1.1+) . 
 
 
 
