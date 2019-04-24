@@ -58,9 +58,16 @@ Autophagy is an important cellular process required for cell homeostasis and can
 There was increased expression of nutrient receptors GLUT1, transferrin receptor (CD71) and large neutral amino acid transporter (CD98) in CD24+ iNKT cells as compared to CD24- iNKT cells.
 
 # Result
+We analyzed iNKT cells from liver, thymus, spleen, bone marrow, lung and Mesenteric lymph nodes
+of 5 weeks C57BL/6 mouse. A population of CD24+ iNKT cells(defined throughout as CD1d/PBS-57 tetramer (Tet)+TCRβ+CD24+)exist specifically in the liver. 
+
+To test whether the cd24+ iNKT cells in the thymus and liver were similar, we labeled the iNKT cells with CD24 CD44 NK1.1 molecular which were used to define the different stage of the development of iNKT cells.
+
+Compared with CD24+ iNKT cells in the thymus which are Tet+CD24+CD44−NK1.1− stage 0 iNKT cells, those CD24+ iNKT cells in the liver are CD44 positive and the majority of them are Tet+CD44+NK1.1+ stage 3  iNKT cells(77%).
 
 
 
+NKTs differentiate in the thymus and migrate to peripheral tissues.The iNKTs in the liver and spleen are CD24 negative. However we found that there are a population of CD24 positive iNKTs specifically in the liver, named CD24+ iNKTs.Different to the CD24+ iNKTs in the thymus which are immature stage 0 iNKTs(CD24- CD44- NK1.1- ), those CD24+ iNKTs in the liver are NK1.1+ iNKTs  
 
 
 
