@@ -38,6 +38,10 @@ Here we found that a population of iNKTs  which is Ter119+ CD24+ specifically in
 
 
 
+
+As a glycosyl phosphatidylinositol-anchor molecule, CD24 mediates signal transduction by recruiting Src family protein tyrosine kinases (PTKs) including c-fgr, lyn and lck via membrane rafts, and activates the mitogen-activated protein kinase pathway, which involves B- and T-cell development and apoptosis, cell binding and granulocyte oxidative burst.21, 22, 23, 24, 25, 26, 27, 28
+
+
 Using an invariant T cell receptor (TCR), they recognize self and foreign lipid antigens presented by CD1d in a conserved manner.
 
 subset of unconventional T cells that participate in both adaptive and innate immunity
@@ -57,6 +61,22 @@ Autophagy is an important cellular process required for cell homeostasis and can
 
 There was increased expression of nutrient receptors GLUT1, transferrin receptor (CD71) and large neutral amino acid transporter (CD98) in CD24+ iNKT cells as compared to CD24- iNKT cells.
 
+
+
+
+
+CD24 is a glycosyl-phosphatidyl-inositol (GPI)-anchored molecule which is expressed on many type of immune cells, including B cells, T cells, neutrophils, eosinophils, dendritic cells, and macrophages as well as some non-immune cells.
+
+
+Diverse immunological functions for CD24 have been reported in various of cell type,however the function of CD24 is unclear in NKT cells.
+
+
+
+
+
+
+
+
 # Result
 **Result 1.A population of CD24+ iNKT cells exist specially in the liver of mice.**
 We analyzed iNKT cells from liver, thymus, spleen, bone marrow, lung and Mesenteric lymph nodes
@@ -72,7 +92,20 @@ NKTs differentiate in the thymus and migrate to peripheral tissues.The iNKTs in 
 
 **2.The CD24+ iNKTs in the liver are CD45+ TER119 hi CD71hi  
 
-Considering that the CD24+ iNKT cells in the liver are different from that in the thymus, we focus on the iNKT cells in the liver.To explore whether CD24+ iNKT use the same TCR profile, using 
+Considering that the CD24+ iNKT cells in the liver are different from that in the thymus, we focus on the iNKT cells in the liver.
+
+CD24 tends to be expressed at higher levels in progenitor cells and metabolically active cells and to a lesser extent in terminally differentiated cells.We wonder whether these CD24+ iNKT cells in the liver is a population of progenitor cell.
+Across the staining of c-kit, sca-1,EP-CAM,We exclude the possibility of that these cell are stem cell like progenitor cells.
+ 
+
+
+
+
+
+
+
+
+
 
 
 ## Methods
