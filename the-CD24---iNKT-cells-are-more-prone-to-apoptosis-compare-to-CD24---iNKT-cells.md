@@ -22,10 +22,7 @@ can be classified into four stages according to their expression of CD24, CD44, 
 
 
 
-In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
 
-
-Here we found that a population of iNKTs  which is Ter119+ CD24+ specifically in the liver instead of spleen
 
 
 
@@ -68,7 +65,12 @@ There was increased expression of nutrient receptors GLUT1, transferrin receptor
 CD24 is a glycosyl-phosphatidyl-inositol (GPI)-anchored molecule which is expressed on many type of immune cells, including B cells, T cells, neutrophils, eosinophils, dendritic cells, and macrophages as well as some non-immune cells.
 
 
-Diverse immunological functions for CD24 have been reported in various of cell type,however the function of CD24 is unclear in NKT cells.
+Diverse immunological functions for CD24 have been reported in various of cell type,such as 
+CD24 was thought to play roles in the development of iNKT cells in the thymus,however little is knows about the function of CD24 in Peripheral organization.
+
+Here we found that a population of iNKTs  which is Ter119+ CD24+ specifically in the liver instead of spleen
+In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
+
 
 
 
