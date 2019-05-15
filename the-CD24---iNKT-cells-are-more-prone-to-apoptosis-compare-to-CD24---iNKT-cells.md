@@ -36,7 +36,6 @@ can be classified into four stages according to their expression of CD24, CD44, 
 
 
 
-As a glycosyl phosphatidylinositol-anchor molecule, CD24 mediates signal transduction by recruiting Src family protein tyrosine kinases (PTKs) including c-fgr, lyn and lck via membrane rafts, and activates the mitogen-activated protein kinase pathway, which involves B- and T-cell development and apoptosis, cell binding and granulocyte oxidative burst.21, 22, 23, 24, 25, 26, 27, 28
 
 
 Using an invariant T cell receptor (TCR), they recognize self and foreign lipid antigens presented by CD1d in a conserved manner.
@@ -64,8 +63,9 @@ There was increased expression of nutrient receptors GLUT1, transferrin receptor
 
 CD24 is a glycosyl-phosphatidyl-inositol (GPI)-anchored molecule which is expressed on many type of immune cells, including B cells, T cells, neutrophils, eosinophils, dendritic cells, and macrophages as well as some non-immune cells.
 
+As a glycosyl phosphatidylinositol-anchor molecule, CD24 mediates signal transduction by recruiting Src family protein tyrosine kinases (PTKs) including c-fgr, lyn and lck via membrane rafts, and activates the mitogen-activated protein kinase pathway, which involves B- and T-cell development and apoptosis, cell binding and granulocyte oxidative burst.21, 22, 23, 24, 25, 26, 27, 28
 
-Diverse immunological functions for CD24 have been reported in various of cell type,such as 
+Diverse immunological functions for CD24 have been reported in various of cell type,  such as 
 CD24 was thought to play roles in the development of iNKT cells in the thymus,however little is knows about the function of CD24 in Peripheral organization.
 
 Here we found that a population of iNKTs  which is Ter119+ CD24+ specifically in the liver instead of spleen
@@ -98,6 +98,10 @@ Considering that the CD24+ iNKT cells in the liver are different from that in th
 
 CD24 tends to be expressed at higher levels in progenitor cells and metabolically active cells and to a lesser extent in terminally differentiated cells.We wonder whether these CD24+ iNKT cells in the liver is a population of progenitor cell.
 Across the staining of c-kit, sca-1,EP-CAM,We exclude the possibility of that these cell are stem cell like progenitor cells.
+
+
+
+
  
 
 
@@ -183,4 +187,11 @@ https://www.nature.com/articles/ni.1841
 You JeongLee Haiguang Wang Gabriel J.Starrett Vanessa Phuong Stephen C.Jameson Kristin A.Hogquist
 https://doi.org/10.1016/j.immuni.2015.06.025
 https://www.sciencedirect.com/science/article/pii/S1074761315003532?via%3Dihub#fig3
+
+### 10.CD24: from A to Z
+Xianfeng Fang, Pan Zheng, Jie Tang & Yang Liu
+Cellular and Molecular Immunology volume 7, pages 100–103 (2010)
+As a glycosyl phosphatidylinositol-anchor molecule, CD24 mediates signal transduction by recruiting Src family protein tyrosine kinases (PTKs) including c-fgr, lyn and lck via membrane rafts, and activates the mitogen-activated protein kinase pathway, which involves B- and T-cell development and apoptosis, cell binding and granulocyte oxidative burst.21, 22, 23, 24, 25, 26, 27, 28
+https://www.nature.com/articles/cmi2009119#ref6
+
 ***
