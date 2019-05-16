@@ -137,7 +137,9 @@ Anti-CD44 (IM7), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-CD24 (M1/69), 
 After blocking Fc receptors with anti-CD16/CD32 hybridoma supernatant, cells were stained with antibodies or tetramers on ice for 45 min.Subsequently, cells were washed and analyzed using a BD VERSE flow cytometer (BD Biosciences).
 
 ### Intracellular staining for cytokines 
-To stain cytokines intracellularly, cells were fixed and permeabilized with BD Fixation/Permeabilization buffer followed by staining with fluorescence-labeled antibodies against IFN-γ or IL-4 in Permeabilization  buffer (eBioscience). 
+To stain cytokines intracellularly, cells were fixed and permeabilized with eBioscience Fixation/Permeabilization buffer followed by staining with fluorescence-labeled antibodies against IFN-γ, IL-4, TGF-β, IL-13 in Permeabilization  buffer (eBioscience). 
+### Analysis of immune responses to α-GalCer
+To test the in vivo responses of liver iNKT cells to α-GalCer, mice were injected intraperitoneally with 2 μg of α-GalCer in 100 μl of phosphate-buffered saline(PBS) or PBS as control group. Mice were killed 4 h post-injection, and liver were isolated for identification of iNKT cells and intracellular cytokine staining, as described in the section ‘Intracellular staining for cytokines and transcription factors’.
 
 ### Statistical analyses
 Prism software was used for unpaired or paired Student’s t-tests (two-tailed).Significance levels were defined as ns (not significant, P > 0.05), *P < 0.05, **P < 0.01, ***P < 0.001, and ****P < 0.0001.
