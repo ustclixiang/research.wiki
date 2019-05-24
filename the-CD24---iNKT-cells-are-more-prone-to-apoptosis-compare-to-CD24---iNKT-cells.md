@@ -92,7 +92,7 @@ Compared with CD24+ iNKT cells in the thymus which are Tet+CD24+CD44−NK1.1− 
 
 NKTs differentiate in the thymus and migrate to peripheral tissues.The iNKTs in the liver and spleen are CD24 negative. However we found that there are a population of CD24 positive iNKTs specifically in the liver, named CD24+ iNKTs.Different to the CD24+ iNKTs in the thymus which are immature stage 0 iNKTs(CD24- CD44- NK1.1- ), those CD24+ iNKTs in the liver are NK1.1+ iNKTs  
 
-**2.The CD24+ iNKTs in the liver are CD45+ TER119 hi CD71hi  
+**2.The CD24+ iNKTs in the liver are CD45+   
 
 Considering that the CD24+ iNKT cells in the liver are different from that in the thymus, we focus on the iNKT cells in the liver.
 
