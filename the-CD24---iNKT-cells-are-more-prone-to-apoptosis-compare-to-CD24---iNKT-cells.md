@@ -97,7 +97,7 @@ NKTs differentiate in the thymus and migrate to peripheral tissues.The iNKTs in 
 Considering that the CD24+ iNKT cells in the liver are different from that in the thymus, we focus on the iNKT cells in the liver.
 
 CD24 tends to be expressed at higher levels in progenitor cells and metabolically active cells and to a lesser extent in terminally differentiated cells.We wonder whether these CD24+ iNKT cells in the liver is a population of progenitor cell.
-Across the staining of c-Kit, Sca-1,EpCAM,We exclude the possibility of that these cell are stem cell like progenitor cells.
+Across the staining of c-Kit, Sca-1, EpCAM, We exclude the possibility of that these cell are stem cell like progenitor cells.
 
 
 
@@ -128,7 +128,9 @@ Cells were analyzed on FACS VERSE (BD Biosciences) and FlowJo software (Tristar)
 
 For staining of iNKT cells, phycoerythrin (PE)- or allophycocyanin (APC)-conjugated PBS-57 loaded on mouse CD1d tetramers (mCD1d/PBS-57) were obtained from the Tetramer Core Facility of the National Institutes of Health.
 
-Anti-CD44 (IM7), anti-CD16/32 (93), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-Ki-67 (16A8), anti-CD8α (53-6.7), anti-CD4 (GK1.5), anti-TCR Vβ7 (TR310), anti-TCR Vβ8.1, 8.2 (KJ16–133.18), anti-PD-1 (29F.1A12), rat IgG1 κ isotype control antibody (RTK2071), anti-CTLA-4 (UC10–4B9), Armenian hamster IgG isotype control antibody (HTK888), rat IgG2a κ isotype control (RTK2758), rat IgG2b κ isotype control (RTK4530), mouse IgG1 κ isotype control antibody (MOPC-21), anti-CD11b (M1/70), anti-CD11c (N418), anti-TER-119/Erythroid (TER-119),and anti-TCR γ/δ (GL3) were purchase from BioLegend.
+Anti-CD44 (IM7), anti-CD16/32 (93), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-CD8α (53-6.7), anti-CD4 (GK1.5), anti-TCR Vβ7 (TR310), anti-TCR Vβ8.1, 8.2 (KJ16–133.18), anti-PD-1 (29F.1A12), rat IgG1 κ isotype control antibody (RTK2071), anti-CTLA-4 (UC10–4B9), Armenian hamster IgG isotype control antibody (HTK888), rat IgG2a κ isotype control (RTK2758), rat IgG2b κ isotype control (RTK4530), mouse IgG1 κ isotype control antibody (MOPC-21), anti-CD11b (M1/70), anti-CD11c (N418), anti-TER-119/Erythroid (TER-119),and anti-TCR γ/δ (GL3) were purchase from BioLegend.
+
+anti-Ki-67 (16A8)
 
 
  
