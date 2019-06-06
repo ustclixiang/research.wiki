@@ -196,8 +196,8 @@ Cellular and Molecular Immunology volume 7, pages 100–103 (2010)
 As a glycosyl phosphatidylinositol-anchor molecule, CD24 mediates signal transduction by recruiting Src family protein tyrosine kinases (PTKs) including c-fgr, lyn and lck via membrane rafts, and activates the mitogen-activated protein kinase pathway, which involves B- and T-cell development and apoptosis, cell binding and granulocyte oxidative burst.21, 22, 23, 24, 25, 26, 27, 28
 https://www.nature.com/articles/cmi2009119#ref6
 
-###11.CD24: A Rheostat That Modulates Cell Surface Receptor Signaling of Diverse Receptors
+### 11.CD24: A Rheostat That Modulates Cell Surface Receptor Signaling of Diverse Receptors
 D. Craig Ayre and Sherri L. Christian
 Front Cell Dev Biol. 2016; 4: 146.
-
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5186806/#B8
 ***
