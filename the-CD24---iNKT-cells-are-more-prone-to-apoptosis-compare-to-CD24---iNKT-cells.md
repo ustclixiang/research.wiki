@@ -97,7 +97,7 @@ NKTs differentiate in the thymus and migrate to peripheral tissues.The iNKTs in 
 Considering that the CD24+ iNKT cells in the liver are different from that in the thymus, we focus on the iNKT cells in the liver.
 
 CD24 tends to be expressed at higher levels in progenitor cells and metabolically active cells and to a lesser extent in terminally differentiated cells.We wonder whether these CD24+ iNKT cells in the liver is a population of progenitor cell.
-Across the staining of c-kit, sca-1,EP-CAM,We exclude the possibility of that these cell are stem cell like progenitor cells.
+Across the staining of c-Kit, Sca-1,EpCAM,We exclude the possibility of that these cell are stem cell like progenitor cells.
 
 
 
@@ -124,12 +124,11 @@ All mice were housed and bred in a specific pathogen-free environment in the ani
 ### Reagents
 α-Galactosylceramide (α-GalCer; KRN7000) was purchased from Avanti Polar Lipids. Percoll was obtained from GE Healthcare. 
 ### Antibodies and tetramers
-Cells were analyzed on FACS VERSE (BD Biosciences) and FlowJo software (Tristar). Cells were stained with following reagents: CD24-FITC/PE/BV421/Percp cy5.5/PE cy7 (M1-69),, anti-TCRβ (H57–597),, anti-CD69 (H1.2F3),, , which were purchase from BioLegend.  were obtained from BD Biosciences.
-
+Cells were analyzed on FACS VERSE (BD Biosciences) and FlowJo software (Tristar). Cells were stained with following reagents: anti-CD24-FITC/PE/BV421/Percp-cy5.5/PE-Cy7   (M1-69),, anti-TCRβ (H57–597),, anti-CD69 (H1.2F3),which were purchase from BioLegend.
 
 For staining of iNKT cells, phycoerythrin (PE)- or allophycocyanin (APC)-conjugated PBS-57 loaded on mouse CD1d tetramers (mCD1d/PBS-57) were obtained from the Tetramer Core Facility of the National Institutes of Health.
 
-Anti-CD44 (IM7), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-CD24 (M1/69) , anti-Ki-67 (16A8), anti-CD8α (53-6.7), anti-CD4 (GK1.5), anti-TCR Vβ7 (TR310), anti-TCR Vβ8.1, 8.2 (KJ16–133.18),  , anti-PD-1 (29F.1A12), , rat IgG1 κ isotype control antibody (RTK2071), anti-CTLA-4 (UC10–4B9), Armenian hamster IgG isotype control antibody (HTK888), , rat IgG2a κ isotype control (RTK2758), rat IgG2b κ isotype control (RTK4530), mouse IgG1 κ isotype control antibody (MOPC-21),  anti-CD16/32 (93), anti-CD11b (M1/70), anti-CD11c (N418), anti-TER-119/Erythroid (TER-119),and anti-TCR γ/δ (GL3) were purchase from BioLegend.
+Anti-CD44 (IM7), anti-TCRβ (H57–597), anti-NK1.1 (PK136), anti-Ki-67 (16A8), anti-CD8α (53-6.7), anti-CD4 (GK1.5), anti-TCR Vβ7 (TR310), anti-TCR Vβ8.1, 8.2 (KJ16–133.18), anti-PD-1 (29F.1A12), rat IgG1 κ isotype control antibody (RTK2071), anti-CTLA-4 (UC10–4B9), Armenian hamster IgG isotype control antibody (HTK888), rat IgG2a κ isotype control (RTK2758), rat IgG2b κ isotype control (RTK4530), mouse IgG1 κ isotype control antibody (MOPC-21), anti-CD16/32 (93), anti-CD11b (M1/70), anti-CD11c (N418), anti-TER-119/Erythroid (TER-119),and anti-TCR γ/δ (GL3) were purchase from BioLegend.
 
 
  
@@ -138,8 +137,9 @@ After blocking Fc receptors with anti-CD16/CD32 hybridoma supernatant, cells wer
 
 ### Intracellular staining for cytokines 
 To stain cytokines intracellularly, cells were fixed and permeabilized with eBioscience Fixation/Permeabilization buffer followed by staining with fluorescence-labeled antibodies against IFN-γ, IL-4, TGF-β, IL-13 in Permeabilization  buffer (eBioscience). 
+
 ### Analysis of immune responses to α-GalCer
-To test the in vivo responses of liver iNKT cells to α-GalCer, mice were injected intraperitoneally with 2 μg of α-GalCer in 100 μl of phosphate-buffered saline(PBS) or PBS as control group. Mice were killed 4 h post-injection, and liver were isolated for identification of iNKT cells and intracellular cytokine staining, as described in the section ‘Intracellular staining for cytokines and transcription factors’.
+To test the in vivo responses of liver iNKT cells to α-GalCer, mice were injected intraperitoneally with 2 μg of α-GalCer in 100 μl of phosphate-buffered saline(PBS) or PBS as control group. Mice were killed 4 h post-injection and liver were isolated for identification of iNKT cells and intracellular cytokine staining, as described in the section ‘Intracellular staining for cytokines and transcription factors’.
 
 ### Statistical analyses
 Prism software was used for unpaired or paired Student’s t-tests (two-tailed).Significance levels were defined as ns (not significant, P > 0.05), *P < 0.05, **P < 0.01, ***P < 0.001, and ****P < 0.0001.
@@ -195,5 +195,9 @@ Xianfeng Fang, Pan Zheng, Jie Tang & Yang Liu
 Cellular and Molecular Immunology volume 7, pages 100–103 (2010)
 As a glycosyl phosphatidylinositol-anchor molecule, CD24 mediates signal transduction by recruiting Src family protein tyrosine kinases (PTKs) including c-fgr, lyn and lck via membrane rafts, and activates the mitogen-activated protein kinase pathway, which involves B- and T-cell development and apoptosis, cell binding and granulocyte oxidative burst.21, 22, 23, 24, 25, 26, 27, 28
 https://www.nature.com/articles/cmi2009119#ref6
+
+###11.CD24: A Rheostat That Modulates Cell Surface Receptor Signaling of Diverse Receptors
+D. Craig Ayre and Sherri L. Christian
+Front Cell Dev Biol. 2016; 4: 146.
 
 ***
