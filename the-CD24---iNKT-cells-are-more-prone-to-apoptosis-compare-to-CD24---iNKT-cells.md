@@ -14,9 +14,7 @@ Upon the activation of TCR and/or cytokine signals, iNKT cells rapidly releasing
 
 Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 cells in the thymus according to their transcript profile and migrate to different periphery tissue playing their specific functions[3,6,7,9].
 
-The development of iNKTs 
-
-can be classified into four stages according to their expression of CD24, CD44, NK1.1. In the stage 0,NKT cells express the molecule CD24，whose characteristic are CD24+ CD44- NK1.1-,then the CD24 molecule is downregulated becoming stage 1 (CD24- CD44- NK1.1-).With the expression of CD44 and NK1.1 ,NKT cells develop into inmature (stage 2: CD24- CD44- NK1.1+)and mature stage(stage 3 CD24- CD44+ NK1.1+) . 
+The development of iNKTs can be classified into four stages according to their expression of CD24, CD44, NK1.1. In the stage 0,NKT cells express the molecule CD24，whose characteristic are CD24+ CD44- NK1.1-,then the CD24 molecule is downregulated becoming stage 1 (CD24- CD44- NK1.1-).With the expression of CD44 and NK1.1 ,NKT cells develop into inmature (stage 2: CD24- CD44- NK1.1+)and mature stage(stage 3 CD24- CD44+ NK1.1+) . 
 
 
 
@@ -63,7 +61,7 @@ There was increased expression of nutrient receptors GLUT1, transferrin receptor
 
 CD24 is a glycosyl-phosphatidyl-inositol (GPI)-anchored molecule which is expressed on many type of immune cells, including B cells, T cells, neutrophils, eosinophils, dendritic cells, and macrophages as well as some non-immune cells.
 
-As a glycosyl phosphatidylinositol-anchor molecule, CD24 mediates signal transduction by recruiting Src family protein tyrosine kinases (PTKs) including c-fgr, lyn and lck via membrane rafts, and activates the mitogen-activated protein kinase pathway, which involves B- and T-cell development and apoptosis, cell binding and granulocyte oxidative burst.21, 22, 23, 24, 25, 26, 27, 28
+
 
 Diverse immunological functions for CD24 have been reported in various of cell type,  such as 
 CD24 was thought to play roles in the development of iNKT cells in the thymus,however little is knows about the function of CD24 in Peripheral organization.
@@ -81,16 +79,13 @@ In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 
 
 # Result
 **Result 1.A population of CD24+ iNKT cells exist specially in the liver of mice.**
-We analyzed iNKT cells from liver, thymus, spleen, bone marrow, lung and Mesenteric lymph nodes
-of 5 weeks C57BL/6 mouse. A population of CD24+ iNKT cells(defined as CD1d/PBS-57 tetramer (Tet)+TCRβ+CD24+)exist specifically in the liver. 
+To investigate whether iNKT cells express the CD24 molecule, We analyzed iNKT cells from liver, thymus, spleen, bone marrow, lung and Mesenteric lymph nodes(MLN) of 5 weeks C57BL/6 mouse. A population of CD24+ iNKT cells(defined as CD1d/PBS-57 tetramer (Tet)+TCRβ+CD24+)exist specifically in the liver,instead of spleen,lung,bone marrow and MLN. 
 
-To test whether the cd24+ iNKT cells in the thymus and liver were similar, we labeled the iNKT cells with CD24 CD44 NK1.1 molecular which were used to define the different stage of the development of iNKT cells.
+It was known that stage 0 iNKT cells in the thymus are CD24 high, we wanna to know whether the cd24+ iNKT cells in the thymus and liver were similar. we labeled the iNKT cells with CD24 CD44 NK1.1 molecular which were used to define the different stage of the development of iNKT cells.
 
 Compared with CD24+ iNKT cells in the thymus which are Tet+CD24+CD44−NK1.1− stage 0 iNKT cells, those CD24+ iNKT cells in the liver are CD44 positive and the majority of them are Tet+CD44+NK1.1+ stage 3  iNKT cells(77%).
 
 
-
-NKTs differentiate in the thymus and migrate to peripheral tissues.The iNKTs in the liver and spleen are CD24 negative. However we found that there are a population of CD24 positive iNKTs specifically in the liver, named CD24+ iNKTs.Different to the CD24+ iNKTs in the thymus which are immature stage 0 iNKTs(CD24- CD44- NK1.1- ), those CD24+ iNKTs in the liver are NK1.1+ iNKTs  
 
 **2.The CD24+ iNKTs in the liver are CD45+   
 
