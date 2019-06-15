@@ -86,16 +86,18 @@ It was known that stage 0 iNKT cells in the thymus are CD24 high, we wanna to kn
 
 Compared with CD24+ iNKT cells in the thymus which are Tet+CD24+CD44−NK1.1− stage 0 iNKT cells, those CD24+ iNKT cells in the liver are CD44 positive and the majority of them are Tet+CD44+NK1.1+ stage 3  iNKT cells(77%).
 
+What's more,we analyzed C57/BL6 mice of different ages, we found those CD24+ iNKT cells are stably exist in the liver independent of the ages.
 
+Considering that the CD24+ iNKT cells in the liver are different from that in the thymus, we focus on the iNKT cells in the liver.
 
 **2.The CD24+ iNKTs in the liver are CD45+   
 
-Considering that the CD24+ iNKT cells in the liver are different from that in the thymus, we focus on the iNKT cells in the liver.
 
 CD24 tends to be expressed at higher levels in progenitor cells and metabolically active cells and to a lesser extent in terminally differentiated cells.We wonder whether these CD24+ iNKT cells in the liver is a population of progenitor cell.
 Across the staining of c-Kit, Sca-1, EpCAM, We exclude the possibility of that these cell are stem cell like progenitor cells.
 
-
+**3. CD24+ iNKT cells have the same potential to secret cytokines as CD24- iNKT cells upon activation**
+iNKT cells could release a group of Th1 and Th2 cytokines upon activation which participate in many immune response. Next we used iNKT cells specific antigens a-Galcer to activate them and detected the  intracellular cytokine through FACS.
 
 
  
