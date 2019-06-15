@@ -2,19 +2,19 @@
 
 
 # Introduction
-Natural killer T cells (NKT cells) are innate-like T cells that recognize lipid antigens presented by non-classic class major histocompatibility complex molecules.
+1.Natural killer T cells (NKT cells) are innate-like T cells that recognize lipid antigens presented by non-classic class major histocompatibility complex molecules.
 
-Invariant NKT cells are a major portion of NKT cells which have a variant T cell antigen receptor (TCR) containing an invariant TCRα chain and a limited TCRβ chains.
+2.Invariant NKT cells are a major portion of NKT cells which have a variant T cell antigen receptor (TCR) containing an invariant TCRα chain and a limited TCRβ chains.
 
-Recognizing self and foreign lipid antigens presented by CD1d is an important characteristic that separating them from conventional T cells[2,5]
+3.Recognizing self and foreign lipid antigens presented by CD1d is an important characteristic that separating them from conventional T cells[2,5]
 
-Upon the activation of TCR and/or cytokine signals, iNKT cells rapidly releasing large amounts of cytokines such as interferon-γ (IFN-γ), interleukin-4 (IL-4) and IL-17 allowing then participating in both adaptive and innate immunity.
+4.Upon the activation of TCR and/or cytokine signals, iNKT cells rapidly releasing large amounts of cytokines such as interferon-γ (IFN-γ), interleukin-4 (IL-4) and IL-17 allowing then participating in both adaptive and innate immunity.
 
 
 
-Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 cells in the thymus according to their transcript profile and migrate to different periphery tissue playing their specific functions[3,6,7,9].
+5.Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 cells in the thymus according to their transcript profile and migrate to different periphery tissue playing their specific functions[3,6,7,9].
 
-The development of iNKTs can be classified into four stages according to their expression of CD24, CD44, NK1.1. In the stage 0,NKT cells express the molecule CD24，whose characteristic are CD24+ CD44- NK1.1-,then the CD24 molecule is downregulated becoming stage 1 (CD24- CD44- NK1.1-).With the expression of CD44 and NK1.1 ,NKT cells develop into inmature (stage 2: CD24- CD44- NK1.1+)and mature stage(stage 3 CD24- CD44+ NK1.1+) . 
+6.The development of iNKTs can be classified into four stages according to their expression of CD24, CD44, NK1.1. In the stage 0,NKT cells express the molecule CD24，whose characteristic are CD24+ CD44- NK1.1-,then the CD24 molecule is downregulated becoming stage 1 (CD24- CD44- NK1.1-).With the expression of CD44 and NK1.1 ,NKT cells develop into inmature (stage 2: CD24- CD44- NK1.1+)and mature stage(stage 3 CD24- CD44+ NK1.1+) . 
 
 
 
@@ -59,14 +59,15 @@ There was increased expression of nutrient receptors GLUT1, transferrin receptor
 
 
 
-CD24 is a glycosyl-phosphatidyl-inositol (GPI)-anchored molecule which is expressed on many type of immune cells, including B cells, T cells, neutrophils, eosinophils, dendritic cells, and macrophages as well as some non-immune cells.
+7.CD24 is a glycosyl-phosphatidyl-inositol (GPI)-anchored molecule which is expressed on many type of immune cells, including B cells, T cells, neutrophils, eosinophils, dendritic cells, and macrophages as well as some non-immune cells.
 
 
 
-Diverse immunological functions for CD24 have been reported in various of cell type,  such as 
+8.Diverse immunological functions for CD24 have been reported in various of cell type,  such as 
 CD24 was thought to play roles in the development of iNKT cells in the thymus,however little is knows about the function of CD24 in Peripheral organization.
 
-Here we found that a population of iNKTs  which is Ter119+ CD24+ specifically in the liver instead of spleen
+9.Here we found that a population of iNKTs  which is Ter119+ CD24+ specifically in the liver instead of spleen
+
 In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
 
 
@@ -125,7 +126,7 @@ and which were purchase from BioLegend.
 
 anti-IL-13 (eBio13A) were purchase from eBioscience.
 
- anti-CTLA-4 (UC10–4B9), anti-TCR Vβ7 (TR310), anti-TCR Vβ8.1, 8.2 (KJ16–133.18),  rat IgG1 κ isotype control antibody (RTK2071),Armenian hamster IgG isotype control antibody (HTK888), rat IgG2a κ isotype control (RTK2758), rat IgG2b κ isotype control (RTK4530), mouse IgG1 κ isotype control antibody (MOPC-21),  were purchase from BioLegend.
+
 
 For staining of iNKT cells, phycoerythrin (PE)- or allophycocyanin (APC)-conjugated PBS-57 loaded on mouse CD1d tetramers (mCD1d/PBS-57) were obtained from the Tetramer Core Facility of the National Institutes of Health.
 
