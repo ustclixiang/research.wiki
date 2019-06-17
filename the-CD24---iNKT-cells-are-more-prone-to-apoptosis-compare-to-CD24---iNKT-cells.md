@@ -4,7 +4,7 @@
 # Introduction
 1.Natural killer T cells (NKT cells) are innate-like T cells that recognize lipid antigens presented by non-classic class major histocompatibility complex molecules.
 
-2.Invariant NKT cells are a major portion of NKT cells which have a variant T cell antigen receptor (TCR) containing an invariant TCRα chain and a limited TCRβ chains.
+2.Invariant NKT cells are a major portion of NKT cells which have a variant T cell antigen receptor (TCR) containing an invariant TCRVα chain paired with a limited TCRVβ chains.
 
 3.Recognizing self and foreign lipid antigens presented by CD1d is an important characteristic that separating them from conventional T cells[2,5]
 
@@ -97,7 +97,9 @@ CD24 tends to be expressed at higher levels in progenitor cells and metabolicall
 Across the staining of c-Kit, Sca-1, EpCAM, We exclude the possibility of that these cell are stem cell like progenitor cells.
 
 **3. CD24+ iNKT cells have the same potential to secret cytokines as CD24- iNKT cells upon activation**
-iNKT cells could release a group of Th1 and Th2 cytokines upon activation which participate in many immune response. Next we used iNKT cells specific antigens a-Galcer to activate them and detected the  intracellular cytokine through FACS.
+iNKT cells could release a group of Th1 and Th2 cytokines upon activation which participate in many immune response. Next we used iNKT cells specific antigens a-Galcer to activate them and detected the  intracellular cytokine through FACS. The percentage of IFN-r+ cells in CD24+ iNKT cells and CD24- iNKT cels have no significance difference. The level of intracellular IL-4, TNF-a, IL-13 are also the same, which means CD24+ iNKT cells have the same potential to produce Th1 and Th2 cytokines when meeting with antigens.
+
+OCH and    
 
 
  
