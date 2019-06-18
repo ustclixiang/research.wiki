@@ -66,7 +66,7 @@ There was increased expression of nutrient receptors GLUT1, transferrin receptor
 8.Diverse immunological functions for CD24 have been reported in various of cell type,  such as 
 CD24 was thought to play roles in the development of iNKT cells in the thymus,however little is knows about the function of CD24 in Peripheral organization.
 
-9.Here we found that a population of iNKTs  which is Ter119+ CD24+ specifically in the liver instead of spleen
+9.Here we found that a population of iNKTs  which is CD24+ specifically in the liver instead of spleen，lung， bone marrow or MLN. This population of iNKT cells are more prone to apoptosis 
 
 In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 and IFN-r after a-Galcer stimulation.
 
