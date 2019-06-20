@@ -8,9 +8,7 @@
 
 3.Recognizing self and foreign lipid antigens presented by CD1d is an important characteristic that separating them from conventional T cells[2,5]
 
-4.Upon the activation of TCR and/or cytokine signals, iNKT cells rapidly releasing large amounts of cytokines such as interferon-γ (IFN-γ), interleukin-4 (IL-4) and IL-17 allowing then participating in both adaptive and innate immunity.
-
-
+4.Upon the activation of TCR and/or cytokine signals, iNKT cells rapidly releasing large amounts of cytokines such as interferon-γ (IFN-γ), interleukin-4 (IL-4) and interleukin-17 (IL-17) allowing them to bridge innate and adaptive immune responses.
 
 5.Analogous to T helper cells, iNKT cells differentiate into NKT1, NKT2 and NKT17 cells in the thymus according to their transcript profile and migrate to different periphery tissue playing their specific functions[3,6,7,9].
 
