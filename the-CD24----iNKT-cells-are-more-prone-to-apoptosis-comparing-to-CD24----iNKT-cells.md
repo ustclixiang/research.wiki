@@ -97,9 +97,11 @@ Across the staining of c-Kit, Sca-1, EpCAM, We exclude the possibility of that t
 **3. CD24+ iNKT cells have the same potential to secret cytokines as CD24- iNKT cells upon activation**
 iNKT cells could release a group of Th1 and Th2 cytokines upon activation which participate in many immune response. Next we used iNKT cells specific antigens a-Galcer to activate them and detected the  intracellular cytokine through FACS. The percentage of IFN-r+ cells in CD24+ iNKT cells and CD24- iNKT cels have no significance difference. The level of intracellular IL-4, TNF-a, IL-13 are also the same, which means CD24+ iNKT cells have the same potential to produce Th1 and Th2 cytokines when meeting with antigens.
 
-OCH and    
 
-
+4. CD24- iNKT cells could turned into CD24+ iNKT cells when transfered into Ja18-/- and CD1d-/- mice
+To investigate the origination of CD24+ iNKT cells，we first generated a mouse strain with
+floxed CD1d alleles (Cd1df/f mice) and crossed this line with a lck-Cre–transgenic mouse strain (Cd1df/f Cre+ mice) ，thereby deleting CD1d expression on thymocyte at the double negative stage. Compared to the wide type mice, these Cd1df/f Cre+ mice had quite low percentage of iNKT cells and nearly no CD24+ iNKT cells in the liver. Above data indicated that CD24+ iNKT cells were developed first in thymus and migrate into liver. Next we wonder to know whether CD24- iNKT cells and CD24+ iNKT cells could developed into CD24+ iNKT cells in the liver tissue. We sorted CD24- iNKT cells and CD24+ iNKT cells from the thymus of Va14 transgenic mice and transferred in CD1d-/- mice intra-venous. We analyzed the percentage of iNKT cells and CD24+ iNKT cells in spleen, liver, thymus after 7 days. We found that only in the liver can we detected the presence of CD24+ iNKT cells. 
+ 
  
 
 
