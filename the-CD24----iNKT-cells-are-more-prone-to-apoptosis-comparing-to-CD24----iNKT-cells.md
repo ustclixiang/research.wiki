@@ -61,8 +61,7 @@ There was increased expression of nutrient receptors GLUT1, transferrin receptor
 
 
 
-8.Diverse immunological functions for CD24 have been reported in various of cell type, 
-such as 
+8.Diverse immunological functions for CD24 have been reported in various of cell type. In T cells, it was thought that the expression of the CD24 gene is essential for homeostatic proliferation of T cells in a lymphopenic environment[12].
 
 CD24 was thought to be highly expressed on stage 0 iNKT cells during the development of iNKT cells in the thymus and reduced when proceeding to stage 1 iNKT cells.
 However little was known about the expression and characteristic of CD24 molecule in iNKT cells in periphery tissue.
@@ -81,6 +80,7 @@ In the liver, the main portion of the iNKT cells is NKT1 cells which secret IL4 
 
 # Result
 **Result 1.A population of CD24+ iNKT cells exist specially in the liver of mice.**
+
 To investigate whether iNKT cells express the CD24 molecule, We analyzed iNKT cells from liver, thymus, spleen, bone marrow, lung and Mesenteric lymph nodes(MLN) of 5 weeks C57BL/6 mouse. A population of CD24+ iNKT cells(defined as CD1d/PBS-57 tetramer (Tet)+TCRβ+CD24+)exist specifically in the liver,instead of spleen,lung,bone marrow and MLN. 
 
 It was known that stage 0 iNKT cells in the thymus are CD24 high, we wanna to know whether the cd24+ iNKT cells in the thymus and liver were similar. we labeled the iNKT cells with CD24 CD44 NK1.1 molecular which were used to define the different stage of the development of iNKT cells.
@@ -225,4 +225,9 @@ https://www.nature.com/articles/cmi2009119#ref6
 D. Craig Ayre and Sherri L. Christian
 Front Cell Dev Biol. 2016; 4: 146.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5186806/#B8
-***
+
+### 12.CD24 Expression on T Cells Is Required for Optimal T Cell Proliferation in Lymphopenic Host
+Ou Li, Pan Zheng, and Yang Liu
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2211842/
+
+
