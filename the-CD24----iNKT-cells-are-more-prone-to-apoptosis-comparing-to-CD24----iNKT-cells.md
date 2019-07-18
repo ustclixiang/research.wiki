@@ -91,7 +91,7 @@ What's more,we analyzed C57/BL6 mice of different ages, we found those CD24+ iNK
 
 Considering that the CD24+ iNKT cells in the liver are different from that in the thymus, we focus on the iNKT cells in the liver.
 
-**2.The CD24+ iNKTs in the liver are CD45+   
+**2.The CD24+ iNKTs in the liver are CD45+   **
 
 
 CD24 tends to be expressed at higher levels in progenitor cells and metabolically active cells and to a lesser extent in terminally differentiated cells.
